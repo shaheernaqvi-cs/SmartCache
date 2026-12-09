@@ -1,0 +1,16 @@
+
+3
+1 Apple
+2 Banana
+3 Orange
+1 Apple
+4 Mango
+2 Banana
+5 Grapes
+1 Apple
+2 Banana
+3 Orange
+4 Mango
+5 Grapes
+10 cherry
+6 kiwi 
